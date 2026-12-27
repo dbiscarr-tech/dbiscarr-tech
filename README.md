@@ -14,3 +14,7 @@ layer with AI coding agents, with evidence for every claim and C4 diagrams check
 ## How I work
 
 Evidence over assumptions. Simple over complex. AI multiplies engineering; people stay accountable.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/diegobiscar/)
